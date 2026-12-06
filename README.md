@@ -42,6 +42,17 @@ uvicorn backend.main:asgi_app --host 0.0.0.0 --port 8081
 
 Siehe `config.yaml`. Eigene Anpassungen in `config.local.yaml` (gitignored).
 
+## Lizenz
+
+Dieses Projekt steht unter der **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)** — siehe [`LICENSE`](LICENSE).
+
+**Erlaubt:** privater und Hobby-Nachbau, Amateurfunk-Nutzung, Anpassungen und Weiterentwicklung ohne kommerzielle Absicht.  
+**Nicht erlaubt:** die Software nutzen oder weitergeben, um damit Geld zu verdienen (Verkauf, bezahlte Dienste, kommerzielle Produkte usw.).
+
+Copyright (c) 2026 Patric Elsen DF7ZZ.
+
+Drittanbieter-Abhängigkeiten (z. B. FastAPI, Socket.IO) behalten ihre eigenen Lizenzen.
+
 ## Authoren
 
 - Patric (DF7ZZ)
